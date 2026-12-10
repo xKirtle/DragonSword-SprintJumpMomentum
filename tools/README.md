@@ -28,3 +28,5 @@ The spot and camera are saved to `%TEMP%\JumpTestRig_spot.txt`. While a start is
 `media/jump_rig.py` (Windows, Python 3, no packages) stays running and waits for **Insert** in game. Each press: reset, hold W + Ctrl, press Space a fixed distance past the start (`--jump-dist`, default 450), release on landing, toggle SprintJumpMomentum with Ctrl+F6 and repeat, then toggle back. So it needs `Debug = true` in SprintJumpMomentum. Ctrl+C quits.
 
 `media/overlay.py <recording.mp4>` (needs `numpy`, `pillow`, `imageio-ffmpeg`) builds `media/overlay_comparison.mp4` and `media/jump_trail.png` from one recording of both runs. Run it from the repo root.
+
+`media/banner.py <recording.mp4>` builds `media/banner_1300x372.png` from the same recording. The GIF is made from the overlay video with ffmpeg (`fps=25,scale=720:-1`, palettegen/paletteuse).
