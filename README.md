@@ -4,6 +4,10 @@ A [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS) Lua mod for **DragonSword: Awake
 
 In the unmodded game, jumping out of a sprint slows you down to normal running speed in the air. This mod lets you carry your sprint momentum through the jump, plus a small extra boost by default.
 
+![Vanilla and modded jump from the same spot with the same inputs](media/jump_trail.png)
+
+Same start, same inputs, jump pressed at the same spot: the modded jump lands further. [Overlay video](media/overlay_comparison.mp4).
+
 ## What the game does
 
 Measured in game with UE4SS:
