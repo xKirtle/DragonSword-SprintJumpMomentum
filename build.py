@@ -1,4 +1,4 @@
-"""Build the Nexus/GitHub release zip: dist/SprintJumpMomentum-<version>.zip
+"""Build the Nexus/GitHub release zip: dist/DragonSword-SprintJumpMomentum-<version>.zip
 
 The zip contains the DS\\Binaries\\Win64\\ue4ss\\Mods\\SprintJumpMomentum folder structure,
 so users extract it into the game folder that contains DS.
@@ -20,7 +20,7 @@ def main() -> None:
 
     dist = ROOT / "dist"
     dist.mkdir(exist_ok=True)
-    out = dist / f"SprintJumpMomentum-{version}.zip"
+    out = dist / f"DragonSword-SprintJumpMomentum-{version}.zip"
 
     files = sorted(p for p in MOD_ROOT.rglob("*") if p.is_file())
     with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as zf:

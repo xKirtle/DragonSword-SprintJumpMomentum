@@ -1,4 +1,4 @@
-# Sprint Jump Momentum
+# DragonSword: Awakening - Sprint Jump Momentum
 
 A [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS) Lua mod for **DragonSword: Awakening** that keeps your sprint speed when you jump.
 
@@ -84,7 +84,7 @@ After editing `main.lua`, press **Ctrl+R** in game to reload Lua mods (if UE4SS 
 python build.py
 ```
 
-This writes `dist/SprintJumpMomentum-<version>.zip` with the `DS\...` folder structure, ready to upload.
+This writes `dist/DragonSword-SprintJumpMomentum-<version>.zip` with the `DS\...` folder structure, ready to upload.
 
 ## License
 
